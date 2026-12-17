@@ -30,6 +30,25 @@ DEFAULT_CATALOG = REPO_ROOT / "catalog.yaml"
 DEFAULT_DEST = REPO_ROOT / ".repos"
 _NO_WINDOW = getattr(subprocess, "CREATE_NO_WINDOW", 0) if os.name == "nt" else 0
 _SHA_RE = re.compile(r"^[0-9a-f]{40,64}$")
+_SAFE_NAME_RE = re.compile(r"^[A-Za-z0-9][A-Za-z0-9._-]*$")
+_SAFE_BRANCH_RE = re.compile(r"^[A-Za-z0-9][A-Za-z0-9._/-]*$")
+_SAFE_URL_RE = re.compile(r"^https://[A-Za-z0-9._-]+/[A-Za-z0-9._/@-]+$")
+
+
+def _validate_repo_entry(item: dict[str, Any]) -> tuple[str, str, str, str]:
+    name = str(item.get("name") or "").strip()
+    url = str(item.get("url") or "").strip()
+    branch = str(item.get("branch") or "main").strip()
+    pinned_sha = str(item.get("pinned_sha") or "").strip()
+    if not _SAFE_NAME_RE.match(name) or ".." in name:
+        raise ValueError(f"invalid repo name: {name!r}")
+    if not _SAFE_URL_RE.match(url):
+        raise ValueError(f"invalid repo url for {name}: {url!r}")
+    if not _SAFE_BRANCH_RE.match(branch) or branch.startswith("-") or ".." in branch:
+        raise ValueError(f"invalid branch for {name}: {branch!r}")
+    if pinned_sha and not _SHA_RE.match(pinned_sha):
+        raise ValueError(f"invalid pinned_sha for {name}: {pinned_sha!r}")
+    return name, url, branch, pinned_sha
 
 
 def load_catalog(path: Path = DEFAULT_CATALOG) -> dict[str, Any]:
@@ -97,14 +116,20 @@ def _clone_or_update_one(
     *,
     at_pin: bool,
 ) -> tuple[str, int, str]:
-    name = str(item["name"])
-    url = str(item["url"])
-    branch = str(item.get("branch") or "main")
-    pinned_sha = str(item.get("pinned_sha") or "").strip()
-    target = dest_root / name
+    try:
+        name, url, branch, pinned_sha = _validate_repo_entry(item)
+    except ValueError as exc:
+        return str(item.get("name") or "<unknown>"), 2, str(exc)
+
+    dest_resolved = dest_root.resolve()
+    target = (dest_resolved / name).resolve()
+    try:
+        target.relative_to(dest_resolved)
+    except ValueError:
+        return name, 2, f"target path escapes dest_root: {target}"
 
     if not target.exists():
-        dest_root.mkdir(parents=True, exist_ok=True)
+        dest_resolved.mkdir(parents=True, exist_ok=True)
         cmd = [
             "git",
             "clone",
@@ -112,6 +137,7 @@ def _clone_or_update_one(
             "1",
             "--branch",
             branch,
+            "--",
             url,
             str(target),
         ]
@@ -126,7 +152,7 @@ def _clone_or_update_one(
             return name, proc.returncode, proc.stderr.strip() or proc.stdout.strip()
         if at_pin and pinned_sha:
             fetch = subprocess.run(
-                ["git", "-C", str(target), "fetch", "--depth", "1", "origin", pinned_sha],
+                ["git", "-C", str(target), "fetch", "--depth", "1", "--", "origin", pinned_sha],
                 capture_output=True,
                 text=True,
                 check=False,
@@ -135,7 +161,7 @@ def _clone_or_update_one(
             if fetch.returncode != 0:
                 return name, fetch.returncode, fetch.stderr.strip()
             co = subprocess.run(
-                ["git", "-C", str(target), "checkout", "--detach", pinned_sha],
+                ["git", "-C", str(target), "checkout", "--detach", pinned_sha, "--"],
                 capture_output=True,
                 text=True,
                 check=False,
@@ -146,10 +172,18 @@ def _clone_or_update_one(
             return name, 0, f"cloned at pin {pinned_sha[:8]}"
         return name, 0, f"cloned {branch}"
 
+    # Guard against parent-repo corruption: never run `git -C <target>` unless target is its own git repo.
+    if not target.is_dir() or not (target / ".git").exists():
+        return (
+            name,
+            1,
+            f"target exists but is not a git repository (missing .git): {target}",
+        )
+
     # Existing clone: refresh to requested target
     if at_pin and pinned_sha:
         fetch = subprocess.run(
-            ["git", "-C", str(target), "fetch", "--depth", "1", "origin", pinned_sha],
+            ["git", "-C", str(target), "fetch", "--depth", "1", "--", "origin", pinned_sha],
             capture_output=True,
             text=True,
             check=False,
@@ -158,7 +192,7 @@ def _clone_or_update_one(
         if fetch.returncode != 0:
             return name, fetch.returncode, fetch.stderr.strip()
         co = subprocess.run(
-            ["git", "-C", str(target), "checkout", "--detach", pinned_sha],
+            ["git", "-C", str(target), "checkout", "--detach", pinned_sha, "--"],
             capture_output=True,
             text=True,
             check=False,
@@ -169,7 +203,7 @@ def _clone_or_update_one(
         return name, 0, f"updated to pin {pinned_sha[:8]}"
 
     fetch = subprocess.run(
-        ["git", "-C", str(target), "fetch", "--depth", "1", "origin", branch],
+        ["git", "-C", str(target), "fetch", "--depth", "1", "--", "origin", branch],
         capture_output=True,
         text=True,
         check=False,
@@ -178,7 +212,7 @@ def _clone_or_update_one(
     if fetch.returncode != 0:
         return name, fetch.returncode, fetch.stderr.strip()
     co = subprocess.run(
-        ["git", "-C", str(target), "checkout", "-B", branch, "FETCH_HEAD"],
+        ["git", "-C", str(target), "checkout", "-B", branch, "FETCH_HEAD", "--"],
         capture_output=True,
         text=True,
         check=False,
@@ -215,12 +249,13 @@ def _cmd_clone(args: argparse.Namespace) -> int:
 
 
 def _resolve_remote_head(item: dict[str, Any]) -> tuple[str, str | None, str]:
-    name = str(item["name"])
-    url = str(item["url"])
-    branch = str(item.get("branch") or "main")
+    try:
+        name, url, branch, _ = _validate_repo_entry(item)
+    except ValueError as exc:
+        return str(item.get("name") or "<unknown>"), None, str(exc)
     ref = f"refs/heads/{branch}"
     proc = subprocess.run(
-        ["git", "ls-remote", url, ref],
+        ["git", "ls-remote", "--", url, ref],
         capture_output=True,
         text=True,
         check=False,
@@ -236,26 +271,50 @@ def _resolve_remote_head(item: dict[str, Any]) -> tuple[str, str | None, str]:
 
 
 def _rewrite_pinned_shas(text: str, updates: dict[str, str]) -> str:
-    """Deterministically replace `pinned_sha:` lines for updated entries while preserving comments/formatting."""
+    """Deterministically replace or insert `pinned_sha:` lines for updated entries while preserving formatting."""
     lines = text.splitlines(keepends=True)
+    name_re = re.compile(r"^(\s*)-\s+name:\s*(\S+)\s*$")
+    sha_re = re.compile(r"^(\s*pinned_sha:\s*)(.*)$")
+    top_key_re = re.compile(r"^[A-Za-z_][A-Za-z0-9_-]*:\s*")
+
     current_name: str | None = None
+    current_indent = "    "
+    current_has_sha = False
     out: list[str] = []
-    name_re = re.compile(r"^(\s*-\s+name:\s*)(\S+)\s*$")
-    sha_re = re.compile(r"^(\s*pinned_sha:\s*)([0-9a-f]{40,64})(\s*)$")
+
+    def _flush_missing_sha() -> None:
+        nonlocal current_has_sha
+        if current_name and current_name in updates and not current_has_sha:
+            # Insert before trailing blank lines so entry stays contiguous.
+            insert_at = len(out)
+            while insert_at > 0 and out[insert_at - 1].strip() == "":
+                insert_at -= 1
+            out.insert(insert_at, f'{current_indent}pinned_sha: "{updates[current_name]}"\n')
+            current_has_sha = True
 
     for line in lines:
-        m_name = name_re.match(line.rstrip("\r\n"))
+        stripped_nl = line.rstrip("\r\n")
+        m_name = name_re.match(stripped_nl)
         if m_name:
+            _flush_missing_sha()
             current_name = m_name.group(2).strip("'\"")
+            current_indent = f"{m_name.group(1)}  "
+            current_has_sha = False
+            out.append(line)
+            continue
+        if top_key_re.match(stripped_nl) and not stripped_nl.startswith("repos:"):
+            _flush_missing_sha()
+            current_name = None
             out.append(line)
             continue
         if current_name and current_name in updates:
-            m_sha = sha_re.match(line.rstrip("\r\n"))
+            m_sha = sha_re.match(stripped_nl)
             if m_sha:
-                newline = "\r\n" if line.endswith("\r\n") else "\n"
-                out.append(f"{m_sha.group(1)}{updates[current_name]}{newline}")
+                out.append(f'{m_sha.group(1)}"{updates[current_name]}"\n')
+                current_has_sha = True
                 continue
         out.append(line)
+    _flush_missing_sha()
     return "".join(out)
 
 
@@ -287,22 +346,38 @@ def _cmd_refresh_pins(args: argparse.Namespace) -> int:
 
     if not updates:
         print("All pinned SHAs are already at upstream branch heads.")
-        return 0
+        return 1 if errors else 0
 
     if args.dry_run:
         print(f"Dry run: {len(updates)} pin(s) would be updated.")
-        return 0
+        return 1 if errors else 0
 
     original = args.catalog.read_text(encoding="utf-8")
     rewritten = _rewrite_pinned_shas(original, updates)
-    # Sanity-check rewritten YAML parses cleanly and retains exact repo count
+    # Sanity-check rewritten YAML parses cleanly, retains exact repo count,
+    # and actually contains every updated SHA.
     parsed = yaml.safe_load(rewritten)
     if not isinstance(parsed, dict) or len(parsed.get("repos", [])) != len(data["repos"]):
         print("error: rewritten catalog failed sanity check", file=sys.stderr)
         return 1
+    by_name_after = {
+        str(entry["name"]): str(entry.get("pinned_sha") or "").strip()
+        for entry in parsed["repos"]
+    }
+    mismatched = [
+        name
+        for name, expected in sorted(updates.items())
+        if by_name_after.get(name) != expected
+    ]
+    if mismatched:
+        print(
+            f"error: rewritten catalog failed post-write verification for: {', '.join(mismatched)}",
+            file=sys.stderr,
+        )
+        return 1
     args.catalog.write_text(rewritten, encoding="utf-8", newline="\n")
     print(f"Updated {len(updates)} pinned SHA(s) in {args.catalog}.")
-    return 0
+    return 1 if errors else 0
 
 
 def build_parser() -> argparse.ArgumentParser:
