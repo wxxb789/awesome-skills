@@ -1,0 +1,38 @@
+name: Sync pins
+
+on:
+  schedule:
+    - cron: "23 2 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: sync-pins
+  cancel-in-progress: false
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+        with:
+          token: ${{ secrets.GITHUB_TOKEN }}
+      - uses: astral-sh/setup-uv@36300bab3f61b84e19f32b6bd26b7897f3c7e951 # v10.4.2
+        with:
+          python-version: "3.13"
+      - name: Refresh pinned_sha entries from upstream default branches
+        run: uv run --script scripts/sync.py refresh-pins --allow-partial
+      - name: Commit and push updated catalog.yaml
+        run: |
+          git add catalog.yaml
+          if git diff --cached --quiet; then
+            echo "All catalog.yaml pinned SHAs are already at upstream heads."
+            exit 0
+          fi
+          git -c user.name="github-actions[bot]" \
+              -c user.email="41898282+github-actions[bot]@users.noreply.github.com" \
+              commit -m "chore(catalog): refresh upstream pinned SHAs"
+          git push origin HEAD:main

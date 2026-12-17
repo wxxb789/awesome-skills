@@ -1,0 +1,32 @@
+# Cloned upstream repositories (populated on demand by scripts/sync.py)
+.repos/
+
+# Secrets & credentials
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+*.pfx
+*.p12
+*.token
+*.secret
+*.credentials
+
+# Personal / machine-specific
+*.local
+*.local.*
+private/
+**/private/
+
+# Python artifacts
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+
+# OS & editor junk
+.DS_Store
+Thumbs.db
+*.swp
+*.swo

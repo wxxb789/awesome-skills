@@ -1,0 +1,512 @@
+schema_version: 1
+description: >-
+  Curated directory of 27 upstream agent, skill, and harness repositories
+  (plus link-only references) maintained alongside wxxb789/hoa. Managed via
+  scripts/sync.py with zero git submodules.
+
+repos:
+  - name: compound-engineering-plugin
+    repo: EveryInc/compound-engineering-plugin
+    url: https://github.com/EveryInc/compound-engineering-plugin
+    branch: main
+    category: eng skills
+    pinned_sha: febc3805e2daaaf00bc994b21528555fbeef3c38
+    what_it_is: >-
+      A cross-harness AI coding-agent plugin of 31 chained workflow skills for
+      brainstorm, plan, work, review, debug, and compound-learning loops.
+    what_to_steal: >-
+      The compounding loop where ce-compound writes docs/solutions learnings
+      that later ce-brainstorm/ce-plan read as grounding.
+
+  - name: superpowers
+    repo: obra/superpowers
+    url: https://github.com/obra/superpowers
+    branch: main
+    category: eng skills
+    pinned_sha: 522986dabe61efd8bee711a6ffe30df679cf6195
+    what_it_is: >-
+      A Claude Code plugin of 14 composable, auto-triggering skills encoding a
+      TDD-first agent dev workflow: brainstorm, plan, worktree, subagent-driven
+      implementation, review.
+    what_to_steal: >-
+      The "writing-skills IS TDD for process docs" meta-skill plus
+      RED-GREEN-REFACTOR-gated subagent-driven-development with two-stage
+      spec-then-code review.
+
+  - name: mattpocock-skills
+    repo: mattpocock/skills
+    url: https://github.com/mattpocock/skills
+    branch: main
+    category: eng skills
+    pinned_sha: 0cf239c83ccd814b53e8d526dd7bef0e9a49aca3
+    what_it_is: >-
+      Matt Pocock's collection of ~41 composable Claude Code agent skills for
+      real engineering: grilling, spec/ticket flows, TDD, code review, and
+      domain modeling.
+    what_to_steal: >-
+      The "grilling" pattern: a relentless pre-build interview that also emits
+      a CONTEXT.md ubiquitous-language glossary and ADRs (grill-with-docs).
+
+  - name: baoyu-skills
+    repo: JimLiu/baoyu-skills
+    url: https://github.com/JimLiu/baoyu-skills
+    branch: main
+    category: content-gen
+    pinned_sha: bf1ff076e25f8da4a339eb1c8cf03361fea5ea4c
+    what_it_is: >-
+      A Claude Code marketplace plugin bundling 21 baoyu-* AI content skills:
+      image cards, infographics, SVG diagrams, covers, slide decks, comics,
+      publishing (WeChat/Weibo/X), translation, and transcript/markdown utilities.
+    what_to_steal: >-
+      Combinatorial dimension systems (Style x Layout x Palette, or Type x
+      Palette x Rendering x Text x Mood) that turn one skill into hundreds of looks.
+
+  - name: ljg-skills
+    repo: lijigang/ljg-skills
+    url: https://github.com/lijigang/ljg-skills
+    branch: master
+    category: thinking-tools
+    pinned_sha: 76b5fb9b657f420287a421737a3a9778c9e53379
+    what_it_is: >-
+      A personal collection of 21 Chinese-language cognition skills that
+      deconstruct concepts, books, papers, and domains into structured thinking
+      frameworks with org-mode/markdown or PNG-card output.
+    what_to_steal: >-
+      The reusable "framework-as-skill" pattern: fixed-dimension deconstruction
+      (8-axis concept anatomy, book's x->f->f(x) reduction) compressed to one
+      epiphany sentence.
+
+  - name: zhijian-skills
+    repo: zjp1997720/zhijian-skills
+    url: https://github.com/zjp1997720/zhijian-skills
+    branch: main
+    category: agent skills
+    pinned_sha: 2ce91858fc19ab4a96cfda7e21222fcc1ba2dd25
+    what_it_is: >-
+      A single-repo portfolio of 11 focused, independently-versioned Agent
+      Skills for Codex ops, workflow orchestration, model routing, knowledge
+      systems, research, and WeChat publishing.
+    what_to_steal: >-
+      registry/skills.json manifest + split of skills/<name>/ payload vs
+      docs/skills/<name>/ bilingual docs, giving each skill its own version.
+
+  - name: dbskill
+    repo: dontbesilent2025/dbskill
+    url: https://github.com/dontbesilent2025/dbskill
+    branch: main
+    category: skills
+    pinned_sha: 785aea3691f542a3f70869f3b588111bd4d1e3d2
+    what_it_is: >-
+      A Chinese Claude Code plugin/marketplace of 28 business & content-creation
+      diagnostic Skills plus a 4,176-atom knowledge base mined from tweets.
+    what_to_steal: >-
+      The /dbs router skill: one entry-point that reads conversation context
+      and auto-dispatches to the right specialized skill.
+
+  - name: Waza
+    repo: tw93/Waza
+    url: https://github.com/tw93/Waza
+    branch: main
+    category: eng skills
+    pinned_sha: 2f8342772cb4bd42625604e75f04d26f94c973d1
+    what_it_is: >-
+      Waza is a cross-agent (Claude Code/Codex/Cursor) plugin of eight
+      engineering-workflow skills: think, ui, check, hunt, write, learn, read,
+      health.
+    what_to_steal: >-
+      The bilingual when_to_use/dispatch_intent frontmatter plus RESOLVER.md
+      routing table that lets one skill trigger across agents/languages.
+
+  - name: Kami
+    repo: tw93/Kami
+    url: https://github.com/tw93/Kami
+    branch: main
+    category: design
+    pinned_sha: e2e167c17a0646d49504cb030e044bc6cf659cb0
+    what_it_is: >-
+      A Claude Code skill and constraint-based design system that typesets
+      professional documents and landing pages into branded PDF/PPTX/PNG
+      deliverables via WeasyPrint.
+    what_to_steal: >-
+      Deterministic delivery gate: per-type content schema + fact-coverage
+      check + page-image visual QA checklist before shipping.
+
+  - name: looper
+    repo: ksimback/looper
+    url: https://github.com/ksimback/looper
+    branch: main
+    category: agent skills
+    pinned_sha: 8a9b7981c212fcbcc4cfeb3cfde5d2bbac8cbb55
+    what_it_is: >-
+      A Claude Code slash-command skill that interviews you to design a
+      well-shaped agent loop (goal, typed verification, cross-model review
+      gates, termination guards) and emits a portable, lintable loop spec.
+    what_to_steal: >-
+      The typed verification taxonomy (programmatic/judge/human) plus a static
+      looper lint that flags loop anti-patterns like all-vibe checks and
+      same-vendor judges.
+
+  - name: no-mistakes
+    repo: kunchenguid/no-mistakes
+    url: https://github.com/kunchenguid/no-mistakes
+    branch: main
+    category: eng skills
+    pinned_sha: 91d52d7b96068808cfc2f49c872b81957028a3fc
+    what_it_is: >-
+      A Go CLI that puts a local git-push gate in front of your remote, running
+      an AI validation pipeline (review, test, docs, lint, push, PR, CI) before
+      opening a clean PR.
+    what_to_steal: >-
+      The SKILL.md gate-loop contract: drive a TOON machine-readable run,
+      respond on every gate:, loop until outcome:, escalate ask-user findings
+      verbatim to the human.
+
+  - name: gnhf
+    repo: kunchenguid/gnhf
+    url: https://github.com/kunchenguid/gnhf
+    branch: main
+    category: orchestration
+    pinned_sha: a8157ac3bcab9f13a1e49352d0fffe843c3536a3
+    what_it_is: >-
+      A cross-platform npm CLI that loops any coding-agent CLI overnight in a
+      git repo, committing one small verified change per iteration until a stop
+      condition.
+    what_to_steal: >-
+      The SKILL.md Hands-Off vs Companion split with a signal-to-action
+      steering table and the rule "stop condition met is not user acceptance".
+
+  - name: lavish-axi
+    repo: kunchenguid/lavish-axi
+    url: https://github.com/kunchenguid/lavish-axi
+    branch: main
+    category: agent tooling
+    pinned_sha: 105bd4bb2a443501ae328a699b57d5e2e576fef5
+    what_it_is: >-
+      An "AXI" CLI (lavish-axi) plus install skill that opens agent-generated
+      HTML artifacts in a local browser for human element/text/Mermaid
+      annotation and long-poll feedback back to the agent.
+    what_to_steal: >-
+      Single-source the SKILL.md from CLI runtime guidance via build:skill,
+      with a check gate that fails on drift.
+
+  - name: no-ai-slop
+    repo: petergyang/no-ai-slop
+    url: https://github.com/petergyang/no-ai-slop
+    branch: main
+    category: prose
+    pinned_sha: 000650b156983f5159695b441477f4e63b25dc85
+    what_it_is: >-
+      An AI-harness writing skill with edit mode (strips 20+ named slop
+      patterns while preserving voice and self-checking against eval.md) and
+      detect mode (quotes each pattern without rewriting).
+    what_to_steal: >-
+      The paired eval.md pass/fail checklist the same agent self-runs on its
+      own edit — a self-critique loop with no separate evaluator agent.
+
+  - name: last30days-skill
+    repo: mvanhorn/last30days-skill
+    url: https://github.com/mvanhorn/last30days-skill
+    branch: main
+    category: research
+    pinned_sha: 736e2ea715d52645f14542f448980166d49d5a05
+    what_it_is: >-
+      A multi-host Agent Skills plugin (/last30days) that searches ~20 social
+      platforms in parallel, scores results by engagement, and an AI judge
+      synthesizes one cited brief.
+    what_to_steal: >-
+      The doctor health-check command that probes every source and prescribes
+      exact fixes: missing key, off-PATH CLI, expired cookie.
+
+  - name: huashu-design
+    repo: alchaincyf/huashu-design
+    url: https://github.com/alchaincyf/huashu-design
+    branch: master
+    category: design
+    pinned_sha: 43dc901889c24750a5661fd8defdd98695c57155
+    what_it_is: >-
+      An agent-agnostic Claude skill turning one prompt into deliverable HTML
+      prototypes, slide decks, MP4/GIF animations, editable PPTX, infographics,
+      and expert design critiques.
+    what_to_steal: >-
+      Brand Asset Protocol: ask, search official brand page, download, grep hex
+      colors from real assets (never guess), freeze into brand-spec.md.
+
+  - name: yao-open-skills
+    repo: yaojingang/yao-open-skills
+    url: https://github.com/yaojingang/yao-open-skills
+    branch: main
+    category: research
+    pinned_sha: 80589b501f26ac141d19647c3f0415f280c027f1
+    what_it_is: >-
+      Curated public collection of Chinese-language Claude Skills that turn
+      decision, business, security, and learning problems into structured
+      multi-format analytical reports.
+    what_to_steal: >-
+      registry/skills.json as single source of truth auto-rendering README
+      catalog + HTML nav via one render script.
+
+  - name: yao-meta-skill
+    repo: yaojingang/yao-meta-skill
+    url: https://github.com/yaojingang/yao-meta-skill
+    branch: main
+    category: meta-skill
+    pinned_sha: 49ce5f23269a1ca14009cc1baac0b3cc6d5787ea
+    what_it_is: >-
+      A Python-driven "Skill OS" that turns workflows into installable agent
+      skills via a semantic Skill IR, multi-target compilers, trigger/output
+      evals, and release-governance gates.
+    what_to_steal: >-
+      Skill IR: one platform-neutral semantic contract compiled to
+      OpenAI/Claude/generic/VS Code adapters, plus train/dev/holdout trigger
+      eval suites.
+
+  - name: dexter
+    repo: virattt/dexter
+    url: https://github.com/virattt/dexter
+    branch: main
+    category: agent
+    pinned_sha: 534f6be455523c5926eba72bdaf4f914555be5c9
+    what_it_is: >-
+      A Bun/TypeScript autonomous financial-research agent that plans, executes
+      tools, self-validates against live market data, and ships
+      DCF/memo/sentiment skills.
+    what_to_steal: >-
+      write-memo's falsifiable thesis bullets ("Claim — evidence with a number.
+      Wrong if observable") plus a steelmanned bear case and tripwire risk
+      table, enforced by a self-critique pass.
+
+  - name: taste-skill
+    repo: Leonxlnx/taste-skill
+    url: https://github.com/Leonxlnx/taste-skill
+    branch: main
+    category: design
+    pinned_sha: 952435f63acece7d2fcb4b4d3c1786c1c43603e0
+    what_it_is: >-
+      A portable Agent Skills library (also a Claude plugin) of anti-slop
+      frontend design and image-generation skills that push AI-built UIs toward
+      premium layout, typography, and motion.
+    what_to_steal: >-
+      The "anti-slop" pattern: each SKILL.md names the specific AI defaults to
+      break (6-line headings, cards-in-cards, left/right repeats) as hard
+      negative constraints.
+
+  - name: ECC
+    repo: affaan-m/ECC
+    url: https://github.com/affaan-m/ECC
+    branch: main
+    category: agent harness
+    pinned_sha: 9bf35cb075ad59f595d8720e7d50a53e47677cb5
+    what_it_is: >-
+      ECC is a harness-native agentic operator plugin (v2.0.0) shipping 278
+      skills, 67 agents, hooks, rules, and MCP conventions across Claude Code,
+      Codex, Cursor, and other harnesses.
+    what_to_steal: >-
+      skill-scout: search local/marketplace/GitHub/web for an existing skill
+      before authoring a new one to avoid duplication.
+
+  - name: gstack
+    repo: garrytan/gstack
+    url: https://github.com/garrytan/gstack
+    branch: main
+    category: eng skills
+    pinned_sha: 05aef1c7c07b400caf02f6774b9a7d10e7fd8ba3
+    what_it_is: >-
+      A suite of 59 Claude Code slash-command skills plus a headless-browser
+      CLI, running an AI engineering sprint from plan through review, QA, and
+      ship.
+    what_to_steal: >-
+      Generate SKILL.md from .tmpl templates via a config-driven gen-skill-docs
+      generator with shared resolver modules (preamble/jargon), so many skills
+      share one prompt spine.
+
+  - name: anthropics-skills
+    repo: anthropics/skills
+    url: https://github.com/anthropics/skills
+    branch: main
+    category: skills
+    pinned_sha: c82f95bc9d46711013adb11f692bcd915f559ce0
+    what_it_is: >-
+      Anthropic's official example Agent Skills repo: 17 self-contained
+      SKILL.md skills (docs, design, MCP, web testing) plus a template and
+      Claude Code plugin marketplace.
+    what_to_steal: >-
+      The SKILL.md pattern: two-field YAML frontmatter (name + when-to-use
+      description) fronting a self-contained instruction folder.
+
+  - name: auto_research-site
+    repo: victorchen96/victorchen96.github.io
+    url: https://github.com/victorchen96/victorchen96.github.io
+    subdir: auto_research
+    branch: main
+    category: orchestration
+    pinned_sha: b8bf65b653da8976492b9a3f99da2b0b46558d1e
+    what_it_is: >-
+      HTML showcase pages plus survey PDFs documenting Deli_AutoResearch: a
+      long-horizon autonomous-agent protocol and a 5-sub-skill paper-writing
+      pipeline producing ICLR-style surveys.
+    what_to_steal: >-
+      3-layer heartbeat watchdog (resident shell guard / durable cron /
+      in-session last_seen) plus stale_count-driven forced structural pivot.
+
+  - name: pstack
+    repo: backnotprop/pstack
+    url: https://github.com/backnotprop/pstack
+    branch: main
+    category: eng skills
+    pinned_sha: 51534cf6ba81c69ebb734fb66478adc4409b9a31
+    what_it_is: >-
+      Poteto's ~60 standalone Agent Skills for AI-driven development (mirror of
+      cursor/plugins/pstack): principle skills, architect/arena/swarm,
+      verification-skill builders, and teaching skills.
+    what_to_steal: >-
+      One principle per skill with an explicit dependency table, and
+      verification-skill creators that turn a repo's checks into a reusable
+      skill; HOA's GDD borrows heavily from it.
+
+  - name: academic-research-skills
+    repo: Imbad0202/academic-research-skills
+    url: https://github.com/Imbad0202/academic-research-skills
+    branch: main
+    category: research
+    pinned_sha: a7a917e6922b31dc0570717a5c61f75c4a4f6388
+    what_it_is: >-
+      A human-in-the-loop academic pipeline (deep research, paper writing,
+      reviewer, integrity gates) with citation locators and a claim-faithfulness
+      audit. CC BY-NC 4.0: study the ideas, do not copy text.
+    what_to_steal: >-
+      Stage integrity gates against a named list of AI-research failure modes,
+      and per-citation locator anchors checked against the cited source.
+
+  - name: noodle
+    repo: poteto/noodle
+    url: https://github.com/poteto/noodle
+    branch: main
+    category: orchestration
+    pinned_sha: 82d2921c52370f23f29086de81ccfb600939c037
+    what_it_is: >-
+      Poteto's Open Source AI software-engineering framework and 29
+      .agents/skills/ workflow skills covering scheduling, planning, execution,
+      adversarial review, worktree management, and reflection.
+    what_to_steal: >-
+      Runtime-independent ideology (repro-gated review, explicit
+      schedule/plan/execute/reflect boundaries) absorbed into HOA/GDD; runtime
+      skills tracked in HOA's catalog/external-skills.yaml as excluded.
+
+links:
+  - repo: multica-ai/andrej-karpathy-skills
+    url: https://github.com/multica-ai/andrej-karpathy-skills
+    what_it_is: >-
+      One SKILL.md distilling four Karpathy anti-slop coding principles: think
+      before coding, simplicity first, surgical changes, goal-driven execution.
+    what_to_steal: >-
+      The "transform imperative tasks into verifiable goals" table ("Fix the
+      bug" -> "write a failing test first").
+
+  - repo: JimLiu/baoyu-design
+    url: https://github.com/JimLiu/baoyu-design
+    what_it_is: >-
+      A portable Agent Skill repackaging Claude Design so local agents produce
+      self-contained HTML mockups, prototypes, and decks.
+    what_to_steal: >-
+      Harness-agnostic SKILL.md that detects the runtime and loads a
+      per-harness references/*.md tool map.
+
+  - repo: blader/humanizer
+    url: https://github.com/blader/humanizer
+    what_it_is: >-
+      Single-SKILL.md rewriter for 26 AI-writing tells from Wikipedia's "Signs
+      of AI writing".
+    what_to_steal: >-
+      Strength-ordered tells with a "weak alone" rule and a post-edit fact
+      check (absorbed into HOA writing ai-tells.md).
+
+  - repo: op7418/Humanizer-zh
+    url: https://github.com/op7418/Humanizer-zh
+    what_it_is: >-
+      Chinese port of humanizer, 31 tells.
+    what_to_steal: >-
+      Constraint precedence (facts > scope > voice > pattern list) and a keep
+      example per rule (absorbed into HOA writing ai-tells.md).
+
+  - repo: taxueseek/say-it-human
+    url: https://github.com/taxueseek/say-it-human
+    what_it_is: >-
+      Chinese plain-writing toolkit: a source map of AI tells across chained
+      skills, plus an archived tech-doc style guide.
+    what_to_steal: >-
+      Topic-swap test, breather sentences, edit-loss check, tech-doc warning
+      placement (absorbed into HOA writing ai-tells.md and tutorial.md).
+
+  - repo: MrGeDiao/shuorenhua
+    url: https://github.com/MrGeDiao/shuorenhua
+    what_it_is: >-
+      Chinese-first de-AI editing skill with a 123-case should-fix/should-not-fix
+      benchmark.
+    what_to_steal: >-
+      Edit scopes (structural/bounded/in-place), quotes judged by function,
+      unsourced-claim handling, register tells judged by object (absorbed into
+      HOA writing ai-tells.md).
+
+  - repo: ayghri/i-have-adhd
+    url: https://github.com/ayghri/i-have-adhd
+    what_it_is: >-
+      ADHD-friendly output skill with hooks and blind evals.
+    what_to_steal: >-
+      Action-first replies, per-turn state, one next step, first/last-line
+      check (absorbed into HOA prompts/adhd-operator-standing-rules.md).
+
+  - repo: juliusbrussee/caveman
+    url: https://github.com/juliusbrussee/caveman
+    what_it_is: >-
+      Terse-reply skill plus a token-saving proxy ecosystem; its own eval
+      measures ~3% median output saving over a plain "Answer concisely." control.
+    what_to_steal: >-
+      Eval design: one-line control arm, length paired with regex fidelity
+      checks, billed totals including added input (absorbed into HOA
+      hoa-skill-create evaluate.md).
+
+  - repo: yaojingang/yao-open-prompts
+    url: https://github.com/yaojingang/yao-open-prompts
+    what_it_is: >-
+      135 scenario-categorized Chinese prompts, mostly marketing and content,
+      with an English mirror and generated catalog (CC-BY-4.0).
+    what_to_steal: >-
+      The protection list for rewording an existing prompt: keep variables,
+      tags and JSON keys verbatim (absorbed into HOA hoa-skill-create evolve.md).
+
+  - repo: titanwings/colleague-skill
+    url: https://github.com/titanwings/colleague-skill
+    what_it_is: >-
+      Distills a colleague, relationship, celebrity, or the owner into persona
+      and work skills, with chat collectors.
+    what_to_steal: >-
+      Work-playbook layer ahead of persona with source priority (absorbed into
+      HOA hoa-skill-create distill-material.md); {scene, wrong, correct}
+      correction records.
+
+  - repo: alchaincyf/nuwa-skill
+    url: https://github.com/alchaincyf/nuwa-skill
+    what_it_is: >-
+      Researches a person or topic and distills a runnable perspective skill.
+    what_to_steal: >-
+      Prior snapshot, increment filter, held-out ground truth, boundaries as
+      behavior (absorbed into HOA hoa-skill-create).
+
+  - repo: lyra81604/zhengxi-views
+    url: https://github.com/lyra81604/zhengxi-views
+    what_it_is: >-
+      Single Chinese skill answering questions about fund manager Zheng Xi from
+      a source-traceable corpus and fund data.
+    what_to_steal: >-
+      Say-vs-do check counting only records inside the actor's tenure window;
+      corpus-silent answers flagged as method-based inference.
+
+  - repo: anthropics/knowledge-work-plugins
+    url: https://github.com/anthropics/knowledge-work-plugins
+    what_it_is: >-
+      Anthropic's role-plugin marketplace (finance, data, legal, sales...)
+      bundling skills, connectors, and commands.
+    what_to_steal: >-
+      data/validate-data pre-share trap list (denominator shifting, incomplete
+      periods, survivorship, average of averages) and finance/variance-analysis
+      narrative anti-patterns.
