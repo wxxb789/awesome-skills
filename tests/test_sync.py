@@ -150,12 +150,19 @@ class SyncTests(unittest.TestCase):
             with self.assertRaises(ValueError):
                 sync._validate_repo_entry(entry)
 
-    def test_real_catalog_validates_and_has_27_repos(self) -> None:
+    def test_real_catalog_validates(self) -> None:
         data = sync.load_catalog()
-        self.assertEqual(len(data["repos"]), 27)
-        for item in data["repos"]:
+        repos = data["repos"]
+        self.assertGreater(len(repos), 0)
+        seen_names: set[str] = set()
+        for item in repos:
             name, url, branch, sha = sync._validate_repo_entry(item)
+            repo = str(item.get("repo") or "").strip()
+            self.assertTrue(repo, f"missing repo field for {name}")
+            self.assertNotIn(name, seen_names, f"duplicate repo name: {name}")
+            seen_names.add(name)
             self.assertTrue(name and url and branch and sha)
+            self.assertRegex(sha, r"^[0-9a-f]{40}$")
 
 
 if __name__ == "__main__":
