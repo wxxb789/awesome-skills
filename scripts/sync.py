@@ -56,7 +56,7 @@ def load_catalog(path: Path = DEFAULT_CATALOG) -> dict[str, Any]:
         raise ValueError(f"catalog not found: {path}")
     data = yaml.safe_load(path.read_text(encoding="utf-8"))
     if not isinstance(data, dict) or not isinstance(data.get("repos"), list):
-        raise ValueError(f"invalid catalog structure in {path}")
+        raise ValueError(f"invalid catalog structure in {path}")  # noqa: TRY004
     return data
 
 
@@ -100,9 +100,9 @@ def _cmd_list(args: argparse.Namespace) -> int:
     for item in repos:
         sha = str(item.get("pinned_sha", ""))[:8]
         print(
-            f"{str(item['name']):<28} "
-            f"{str(item.get('category', '')):<16} "
-            f"{str(item.get('branch', 'main')):<8} "
+            f"{item['name']!s:<28} "
+            f"{item.get('category', '')!s:<16} "
+            f"{item.get('branch', 'main')!s:<8} "
             f"{sha:<10} "
             f"{item['repo']}"
         )
