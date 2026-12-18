@@ -10,7 +10,7 @@ repos:
     url: https://github.com/EveryInc/compound-engineering-plugin
     branch: main
     category: eng skills
-    pinned_sha: febc3805e2daaaf00bc994b21528555fbeef3c38
+    pinned_sha: "2797c4f322fdd0a11a7f3b1087599fa84442f084"
     what_it_is: >-
       A cross-harness AI coding-agent plugin of 31 chained workflow skills for
       brainstorm, plan, work, review, debug, and compound-learning loops.
@@ -38,7 +38,7 @@ repos:
     url: https://github.com/mattpocock/skills
     branch: main
     category: eng skills
-    pinned_sha: 0cf239c83ccd814b53e8d526dd7bef0e9a49aca3
+    pinned_sha: "61703f8f71d668e40369940cc95e0d758d02e67b"
     what_it_is: >-
       Matt Pocock's collection of ~41 composable Claude Code agent skills for
       real engineering: grilling, spec/ticket flows, TDD, code review, and
@@ -151,7 +151,7 @@ repos:
     url: https://github.com/kunchenguid/no-mistakes
     branch: main
     category: eng skills
-    pinned_sha: 91d52d7b96068808cfc2f49c872b81957028a3fc
+    pinned_sha: "43408cd3bc00be2823c91d95a8470ad1adfea563"
     what_it_is: >-
       A Go CLI that puts a local git-push gate in front of your remote, running
       an AI validation pipeline (review, test, docs, lint, push, PR, CI) before
@@ -208,7 +208,7 @@ repos:
     url: https://github.com/mvanhorn/last30days-skill
     branch: main
     category: research
-    pinned_sha: 736e2ea715d52645f14542f448980166d49d5a05
+    pinned_sha: "92a979592457a96f6f4a009c98bc17d135bc2531"
     what_it_is: >-
       A multi-host Agent Skills plugin (/last30days) that searches ~20 social
       platforms in parallel, scores results by engagement, and an AI judge
@@ -280,7 +280,7 @@ repos:
     url: https://github.com/Leonxlnx/taste-skill
     branch: main
     category: design
-    pinned_sha: 952435f63acece7d2fcb4b4d3c1786c1c43603e0
+    pinned_sha: "bada7b70eb0c0f0d59ebfeac5c3022d54646b0eb"
     what_it_is: >-
       A portable Agent Skills library (also a Claude plugin) of anti-slop
       frontend design and image-generation skills that push AI-built UIs toward
@@ -295,7 +295,7 @@ repos:
     url: https://github.com/affaan-m/ECC
     branch: main
     category: agent harness
-    pinned_sha: 9bf35cb075ad59f595d8720e7d50a53e47677cb5
+    pinned_sha: "a5e1aeca134ae9c7a39f825fe2c6e703f09957ef"
     what_it_is: >-
       ECC is a harness-native agentic operator plugin (v2.0.0) shipping 278
       skills, 67 agents, hooks, rules, and MCP conventions across Claude Code,
@@ -309,7 +309,7 @@ repos:
     url: https://github.com/garrytan/gstack
     branch: main
     category: eng skills
-    pinned_sha: 05aef1c7c07b400caf02f6774b9a7d10e7fd8ba3
+    pinned_sha: "a7273c0c898a3aebb92b0457e1cb6f0744780f90"
     what_it_is: >-
       A suite of 59 Claude Code slash-command skills plus a headless-browser
       CLI, running an AI engineering sprint from plan through review, QA, and
@@ -339,7 +339,7 @@ repos:
     subdir: auto_research
     branch: main
     category: orchestration
-    pinned_sha: b8bf65b653da8976492b9a3f99da2b0b46558d1e
+    pinned_sha: "7b3cda265d4e2111915c24fa5715708e896f2c35"
     what_it_is: >-
       HTML showcase pages plus survey PDFs documenting Deli_AutoResearch: a
       long-horizon autonomous-agent protocol and a 5-sub-skill paper-writing
@@ -353,7 +353,7 @@ repos:
     url: https://github.com/backnotprop/pstack
     branch: main
     category: eng skills
-    pinned_sha: 51534cf6ba81c69ebb734fb66478adc4409b9a31
+    pinned_sha: "1f97edcf43e2d2543275c28e09700e85f2a3a941"
     what_it_is: >-
       Poteto's ~60 standalone Agent Skills for AI-driven development (mirror of
       cursor/plugins/pstack): principle skills, architect/arena/swarm,
@@ -368,7 +368,7 @@ repos:
     url: https://github.com/Imbad0202/academic-research-skills
     branch: main
     category: research
-    pinned_sha: a7a917e6922b31dc0570717a5c61f75c4a4f6388
+    pinned_sha: "fc0e7f761c4944cff60f0758146fa0380fbe46f8"
     what_it_is: >-
       A human-in-the-loop academic pipeline (deep research, paper writing,
       reviewer, integrity gates) with citation locators and a claim-faithfulness
