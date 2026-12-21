@@ -28,6 +28,8 @@ jobs:
         id: refresh
         continue-on-error: true
         run: uv run --script scripts/sync.py refresh-pins --allow-partial
+      - name: Validate updated catalog.yaml
+        run: uv run --with pytest==9.2.0 --with "pyyaml>=6" pytest tests/test_sync.py -k real_catalog
       - name: Commit and push updated catalog.yaml
         run: |
           git add catalog.yaml
