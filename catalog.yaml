@@ -10,7 +10,7 @@ repos:
     url: https://github.com/EveryInc/compound-engineering-plugin
     branch: main
     category: eng skills
-    pinned_sha: "2797c4f322fdd0a11a7f3b1087599fa84442f084"
+    pinned_sha: "0f34f50bb6353d0f880ab84d94e88ef4691e6536"
     what_it_is: >-
       A cross-harness AI coding-agent plugin of 31 chained workflow skills for
       brainstorm, plan, work, review, debug, and compound-learning loops.
@@ -95,7 +95,7 @@ repos:
     url: https://github.com/dontbesilent2025/dbskill
     branch: main
     category: skills
-    pinned_sha: "255693841b9558c9c46e9c08b842c4aaad956d36"
+    pinned_sha: "014d1feab4c19590a50b92b7121396f6461f3881"
     what_it_is: >-
       A Chinese Claude Code plugin/marketplace of 28 business & content-creation
       diagnostic Skills plus a 4,176-atom knowledge base mined from tweets.
@@ -151,7 +151,7 @@ repos:
     url: https://github.com/kunchenguid/no-mistakes
     branch: main
     category: eng skills
-    pinned_sha: "99e7e41f16a14e9a7e9d28c34752eaf2c0e8d6a9"
+    pinned_sha: "baebfb369ed4a4a92311d230d4809945140a1b7a"
     what_it_is: >-
       A Go CLI that puts a local git-push gate in front of your remote, running
       an AI validation pipeline (review, test, docs, lint, push, PR, CI) before
@@ -180,7 +180,7 @@ repos:
     url: https://github.com/kunchenguid/lavish-axi
     branch: main
     category: agent tooling
-    pinned_sha: "6a03f33c0d4e932f601948aaf93a1ccb4180979d"
+    pinned_sha: "fabe9521027f0425e7a22348910c33187bf88b91"
     what_it_is: >-
       An "AXI" CLI (lavish-axi) plus install skill that opens agent-generated
       HTML artifacts in a local browser for human element/text/Mermaid
@@ -222,7 +222,7 @@ repos:
     url: https://github.com/alchaincyf/huashu-design
     branch: master
     category: design
-    pinned_sha: 43dc901889c24750a5661fd8defdd98695c57155
+    pinned_sha: "5a9ece81e7774a1a1bbdbab8da55daef571e2b68"
     what_it_is: >-
       An agent-agnostic Claude skill turning one prompt into deliverable HTML
       prototypes, slide decks, MP4/GIF animations, editable PPTX, infographics,
@@ -236,7 +236,7 @@ repos:
     url: https://github.com/yaojingang/yao-open-skills
     branch: main
     category: research
-    pinned_sha: 80589b501f26ac141d19647c3f0415f280c027f1
+    pinned_sha: "d0f92dc4670ad3a7b7401ce7c739bf079775150b"
     what_it_is: >-
       Curated public collection of Chinese-language Claude Skills that turn
       decision, business, security, and learning problems into structured
@@ -295,7 +295,7 @@ repos:
     url: https://github.com/affaan-m/ECC
     branch: main
     category: agent harness
-    pinned_sha: "794513ac4b188d2bca645a9e44e258c89c8ba92e"
+    pinned_sha: "e705de70b1a7ce068f00f12385405d3ad90373fd"
     what_it_is: >-
       ECC is a harness-native agentic operator plugin (v2.0.0) shipping 278
       skills, 67 agents, hooks, rules, and MCP conventions across Claude Code,
@@ -309,7 +309,7 @@ repos:
     url: https://github.com/garrytan/gstack
     branch: main
     category: eng skills
-    pinned_sha: "32ece031804ea49a3f2ae4bbd44721d7e24a283f"
+    pinned_sha: "55b2558967de9f034080762939567cc04f9d2f57"
     what_it_is: >-
       A suite of 59 Claude Code slash-command skills plus a headless-browser
       CLI, running an AI engineering sprint from plan through review, QA, and
@@ -353,7 +353,7 @@ repos:
     url: https://github.com/backnotprop/pstack
     branch: main
     category: eng skills
-    pinned_sha: "b5041504c48fc9b357237d79e1fb6ebcbfe277ce"
+    pinned_sha: "8dc8b6a4d148e04599f0f09ea5043e7a8f87a343"
     what_it_is: >-
       Poteto's ~60 standalone Agent Skills for AI-driven development (mirror of
       cursor/plugins/pstack): principle skills, architect/arena/swarm,
@@ -368,7 +368,7 @@ repos:
     url: https://github.com/Imbad0202/academic-research-skills
     branch: main
     category: research
-    pinned_sha: "1d38b81509a7d70188a27532359126e96ae6d26c"
+    pinned_sha: "8a70cb5a6e0a65ed884cc17478533eb655dcdf02"
     what_it_is: >-
       A human-in-the-loop academic pipeline (deep research, paper writing,
       reviewer, integrity gates) with citation locators and a claim-faithfulness
