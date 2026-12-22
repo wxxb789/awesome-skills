@@ -10,7 +10,7 @@ repos:
     url: https://github.com/EveryInc/compound-engineering-plugin
     branch: main
     category: eng skills
-    pinned_sha: "0f34f50bb6353d0f880ab84d94e88ef4691e6536"
+    pinned_sha: "3530b8678fbd9fe70cec9e216f8f0625111a8f98"
     what_it_is: >-
       A cross-harness AI coding-agent plugin of 31 chained workflow skills for
       brainstorm, plan, work, review, debug, and compound-learning loops.
@@ -108,7 +108,7 @@ repos:
     url: https://github.com/tw93/Waza
     branch: main
     category: eng skills
-    pinned_sha: "5fcfccf136b785556253bf104afabbed235ef099"
+    pinned_sha: "59f3ee707a24f1bfaa632f4c06c60dac91013278"
     what_it_is: >-
       Waza is a cross-agent (Claude Code/Codex/Cursor) plugin of eight
       engineering-workflow skills: think, ui, check, hunt, write, learn, read,
@@ -166,7 +166,7 @@ repos:
     url: https://github.com/kunchenguid/gnhf
     branch: main
     category: orchestration
-    pinned_sha: a8157ac3bcab9f13a1e49352d0fffe843c3536a3
+    pinned_sha: "a858e34baf60907e45086c437019ef3768f468ef"
     what_it_is: >-
       A cross-platform npm CLI that loops any coding-agent CLI overnight in a
       git repo, committing one small verified change per iteration until a stop
@@ -180,7 +180,7 @@ repos:
     url: https://github.com/kunchenguid/lavish-axi
     branch: main
     category: agent tooling
-    pinned_sha: "fabe9521027f0425e7a22348910c33187bf88b91"
+    pinned_sha: "f50f55e7e62ece1aa044c48d27dd626d8bea9d76"
     what_it_is: >-
       An "AXI" CLI (lavish-axi) plus install skill that opens agent-generated
       HTML artifacts in a local browser for human element/text/Mermaid
@@ -208,7 +208,7 @@ repos:
     url: https://github.com/mvanhorn/last30days-skill
     branch: main
     category: research
-    pinned_sha: "827d1080b3dfde26158dc8705176d3dfbef8061c"
+    pinned_sha: "d95277f2d684b4004383158cd71772e82dfd5cdb"
     what_it_is: >-
       A multi-host Agent Skills plugin (/last30days) that searches ~20 social
       platforms in parallel, scores results by engagement, and an AI judge
@@ -236,7 +236,7 @@ repos:
     url: https://github.com/yaojingang/yao-open-skills
     branch: main
     category: research
-    pinned_sha: "d0f92dc4670ad3a7b7401ce7c739bf079775150b"
+    pinned_sha: "bcdcd5e0a089dc321fd0fbddeba31bf2707835ca"
     what_it_is: >-
       Curated public collection of Chinese-language Claude Skills that turn
       decision, business, security, and learning problems into structured
@@ -295,7 +295,7 @@ repos:
     url: https://github.com/affaan-m/ECC
     branch: main
     category: agent harness
-    pinned_sha: "e705de70b1a7ce068f00f12385405d3ad90373fd"
+    pinned_sha: "292c2a2396ab88bf441be853fc5fbcd9a6ac6714"
     what_it_is: >-
       ECC is a harness-native agentic operator plugin (v2.0.0) shipping 278
       skills, 67 agents, hooks, rules, and MCP conventions across Claude Code,
@@ -309,7 +309,7 @@ repos:
     url: https://github.com/garrytan/gstack
     branch: main
     category: eng skills
-    pinned_sha: "55b2558967de9f034080762939567cc04f9d2f57"
+    pinned_sha: "7a96b7f1c4ceb4474318f07cd7f5f41dbb9e4f33"
     what_it_is: >-
       A suite of 59 Claude Code slash-command skills plus a headless-browser
       CLI, running an AI engineering sprint from plan through review, QA, and
@@ -368,7 +368,7 @@ repos:
     url: https://github.com/Imbad0202/academic-research-skills
     branch: main
     category: research
-    pinned_sha: "8a70cb5a6e0a65ed884cc17478533eb655dcdf02"
+    pinned_sha: "8fe2f06ed7059b66aa07f40e0ecbfdfb4189dfbb"
     what_it_is: >-
       A human-in-the-loop academic pipeline (deep research, paper writing,
       reviewer, integrity gates) with citation locators and a claim-faithfulness
