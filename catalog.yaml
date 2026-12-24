@@ -10,7 +10,7 @@ repos:
     url: https://github.com/EveryInc/compound-engineering-plugin
     branch: main
     category: eng skills
-    pinned_sha: "624c2b9dc361fc1def4a6fbee9886f607bdf5ab1"
+    pinned_sha: "6119fafcae8c4bf75147adbe12555d3b3efe707b"
     what_it_is: >-
       A cross-harness AI coding-agent plugin of 31 chained workflow skills for
       brainstorm, plan, work, review, debug, and compound-learning loops.
@@ -38,7 +38,7 @@ repos:
     url: https://github.com/mattpocock/skills
     branch: main
     category: eng skills
-    pinned_sha: "6634aff3416b6cd9cc6ac825ab68349096ff35eb"
+    pinned_sha: "688f28b1fffc493a91d0d92f4a41ec1a8a853194"
     what_it_is: >-
       Matt Pocock's collection of ~41 composable Claude Code agent skills for
       real engineering: grilling, spec/ticket flows, TDD, code review, and
@@ -95,7 +95,7 @@ repos:
     url: https://github.com/dontbesilent2025/dbskill
     branch: main
     category: skills
-    pinned_sha: "014d1feab4c19590a50b92b7121396f6461f3881"
+    pinned_sha: "d0300014f24202758bc72ad4f079477a370ba626"
     what_it_is: >-
       A Chinese Claude Code plugin/marketplace of 28 business & content-creation
       diagnostic Skills plus a 4,176-atom knowledge base mined from tweets.
@@ -151,7 +151,7 @@ repos:
     url: https://github.com/kunchenguid/no-mistakes
     branch: main
     category: eng skills
-    pinned_sha: "a246d01527216d29478691d132887cdabb73bde9"
+    pinned_sha: "d9085c162c89a8233cf58fc0f27909c2ba6a9064"
     what_it_is: >-
       A Go CLI that puts a local git-push gate in front of your remote, running
       an AI validation pipeline (review, test, docs, lint, push, PR, CI) before
@@ -222,7 +222,7 @@ repos:
     url: https://github.com/alchaincyf/huashu-design
     branch: master
     category: design
-    pinned_sha: "6ac2c1cd578d84efe7064cafaaf8b99e152785d8"
+    pinned_sha: "7dbb8799f0efe46c97f0845505eef3ec6baee3ec"
     what_it_is: >-
       An agent-agnostic Claude skill turning one prompt into deliverable HTML
       prototypes, slide decks, MP4/GIF animations, editable PPTX, infographics,
@@ -295,7 +295,7 @@ repos:
     url: https://github.com/affaan-m/ECC
     branch: main
     category: agent harness
-    pinned_sha: "e742e243f7cd73ce93a1132b435853f3d35e076c"
+    pinned_sha: "88e768f5966094ce7ee163d205ce61c0a566ae31"
     what_it_is: >-
       ECC is a harness-native agentic operator plugin (v2.0.0) shipping 278
       skills, 67 agents, hooks, rules, and MCP conventions across Claude Code,
@@ -309,7 +309,7 @@ repos:
     url: https://github.com/garrytan/gstack
     branch: main
     category: eng skills
-    pinned_sha: "7f581a611bebb602b9324a06541b4446f345336c"
+    pinned_sha: "225af3000430af6e11444301a2f7144c9fbe424b"
     what_it_is: >-
       A suite of 59 Claude Code slash-command skills plus a headless-browser
       CLI, running an AI engineering sprint from plan through review, QA, and
@@ -353,7 +353,7 @@ repos:
     url: https://github.com/backnotprop/pstack
     branch: main
     category: eng skills
-    pinned_sha: "8dc8b6a4d148e04599f0f09ea5043e7a8f87a343"
+    pinned_sha: "240423f155871c2748a59cab0d15aa5b2914fbda"
     what_it_is: >-
       Poteto's ~60 standalone Agent Skills for AI-driven development (mirror of
       cursor/plugins/pstack): principle skills, architect/arena/swarm,
@@ -368,7 +368,7 @@ repos:
     url: https://github.com/Imbad0202/academic-research-skills
     branch: main
     category: research
-    pinned_sha: "8f7fbca22f8a094422d0a62bbf468bc1fb67e4be"
+    pinned_sha: "96b59ed8bc5454e3409c4c475c612df37d47d083"
     what_it_is: >-
       A human-in-the-loop academic pipeline (deep research, paper writing,
       reviewer, integrity gates) with citation locators and a claim-faithfulness
