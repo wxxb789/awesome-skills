@@ -10,7 +10,7 @@ repos:
     url: https://github.com/EveryInc/compound-engineering-plugin
     branch: main
     category: eng skills
-    pinned_sha: "6119fafcae8c4bf75147adbe12555d3b3efe707b"
+    pinned_sha: "e0000d3fcb786a6a57255b05db87313d6e33ee7d"
     what_it_is: >-
       A cross-harness AI coding-agent plugin of 31 chained workflow skills for
       brainstorm, plan, work, review, debug, and compound-learning loops.
@@ -95,7 +95,7 @@ repos:
     url: https://github.com/dontbesilent2025/dbskill
     branch: main
     category: skills
-    pinned_sha: "d0300014f24202758bc72ad4f079477a370ba626"
+    pinned_sha: "d102fa09dabe5cb7f547c8bf7918c6d6e727cd12"
     what_it_is: >-
       A Chinese Claude Code plugin/marketplace of 28 business & content-creation
       diagnostic Skills plus a 4,176-atom knowledge base mined from tweets.
@@ -151,7 +151,7 @@ repos:
     url: https://github.com/kunchenguid/no-mistakes
     branch: main
     category: eng skills
-    pinned_sha: "d9085c162c89a8233cf58fc0f27909c2ba6a9064"
+    pinned_sha: "fea8a930c993f1782743e4e3656b378e3f0d1805"
     what_it_is: >-
       A Go CLI that puts a local git-push gate in front of your remote, running
       an AI validation pipeline (review, test, docs, lint, push, PR, CI) before
@@ -180,7 +180,7 @@ repos:
     url: https://github.com/kunchenguid/lavish-axi
     branch: main
     category: agent tooling
-    pinned_sha: "c66847c63be6c10ab3dca2f8b9b3d477ccadf5e3"
+    pinned_sha: "6e34d63a4a0ae0baa2ff622a1bde8f9846339257"
     what_it_is: >-
       An "AXI" CLI (lavish-axi) plus install skill that opens agent-generated
       HTML artifacts in a local browser for human element/text/Mermaid
@@ -222,7 +222,7 @@ repos:
     url: https://github.com/alchaincyf/huashu-design
     branch: master
     category: design
-    pinned_sha: "7dbb8799f0efe46c97f0845505eef3ec6baee3ec"
+    pinned_sha: "a2a4e94041c445cf87ff3d1d316c40c10178c305"
     what_it_is: >-
       An agent-agnostic Claude skill turning one prompt into deliverable HTML
       prototypes, slide decks, MP4/GIF animations, editable PPTX, infographics,
@@ -309,7 +309,7 @@ repos:
     url: https://github.com/garrytan/gstack
     branch: main
     category: eng skills
-    pinned_sha: "225af3000430af6e11444301a2f7144c9fbe424b"
+    pinned_sha: "ab586066f7d5bbad440d78f3e0c02d6b455def2e"
     what_it_is: >-
       A suite of 59 Claude Code slash-command skills plus a headless-browser
       CLI, running an AI engineering sprint from plan through review, QA, and
@@ -353,7 +353,7 @@ repos:
     url: https://github.com/backnotprop/pstack
     branch: main
     category: eng skills
-    pinned_sha: "240423f155871c2748a59cab0d15aa5b2914fbda"
+    pinned_sha: "8b6f0a1f7f2bb11009816b76701f03ed5ebb56c7"
     what_it_is: >-
       Poteto's ~60 standalone Agent Skills for AI-driven development (mirror of
       cursor/plugins/pstack): principle skills, architect/arena/swarm,
@@ -368,7 +368,7 @@ repos:
     url: https://github.com/Imbad0202/academic-research-skills
     branch: main
     category: research
-    pinned_sha: "96b59ed8bc5454e3409c4c475c612df37d47d083"
+    pinned_sha: "76e8db18706b185cff674daea7f60ab3dc1a178f"
     what_it_is: >-
       A human-in-the-loop academic pipeline (deep research, paper writing,
       reviewer, integrity gates) with citation locators and a claim-faithfulness
