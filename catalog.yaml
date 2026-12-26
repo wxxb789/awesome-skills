@@ -10,7 +10,7 @@ repos:
     url: https://github.com/EveryInc/compound-engineering-plugin
     branch: main
     category: eng skills
-    pinned_sha: "e0000d3fcb786a6a57255b05db87313d6e33ee7d"
+    pinned_sha: "87177b00adc1323f9122ffbb4f0794cd7b1603c6"
     what_it_is: >-
       A cross-harness AI coding-agent plugin of 31 chained workflow skills for
       brainstorm, plan, work, review, debug, and compound-learning loops.
@@ -108,7 +108,7 @@ repos:
     url: https://github.com/tw93/Waza
     branch: main
     category: eng skills
-    pinned_sha: "59f3ee707a24f1bfaa632f4c06c60dac91013278"
+    pinned_sha: "388e3e07fbe34bf8d083168ad3f729fa025b2666"
     what_it_is: >-
       Waza is a cross-agent (Claude Code/Codex/Cursor) plugin of eight
       engineering-workflow skills: think, ui, check, hunt, write, learn, read,
@@ -122,7 +122,7 @@ repos:
     url: https://github.com/tw93/Kami
     branch: main
     category: design
-    pinned_sha: e2e167c17a0646d49504cb030e044bc6cf659cb0
+    pinned_sha: "ebb5de6f9ddbbc19b4c3c47156868856ec403800"
     what_it_is: >-
       A Claude Code skill and constraint-based design system that typesets
       professional documents and landing pages into branded PDF/PPTX/PNG
@@ -151,7 +151,7 @@ repos:
     url: https://github.com/kunchenguid/no-mistakes
     branch: main
     category: eng skills
-    pinned_sha: "fea8a930c993f1782743e4e3656b378e3f0d1805"
+    pinned_sha: "598ecdb41f2d8196ab3992f6543d01a6f3625cb3"
     what_it_is: >-
       A Go CLI that puts a local git-push gate in front of your remote, running
       an AI validation pipeline (review, test, docs, lint, push, PR, CI) before
@@ -180,7 +180,7 @@ repos:
     url: https://github.com/kunchenguid/lavish-axi
     branch: main
     category: agent tooling
-    pinned_sha: "6e34d63a4a0ae0baa2ff622a1bde8f9846339257"
+    pinned_sha: "f1929ced9c2112055661ae12619644a6ea25d332"
     what_it_is: >-
       An "AXI" CLI (lavish-axi) plus install skill that opens agent-generated
       HTML artifacts in a local browser for human element/text/Mermaid
@@ -280,7 +280,7 @@ repos:
     url: https://github.com/Leonxlnx/taste-skill
     branch: main
     category: design
-    pinned_sha: "bada7b70eb0c0f0d59ebfeac5c3022d54646b0eb"
+    pinned_sha: "033b4aa63209158a6a8dd90c8a20bc2e782efbca"
     what_it_is: >-
       A portable Agent Skills library (also a Claude plugin) of anti-slop
       frontend design and image-generation skills that push AI-built UIs toward
@@ -309,7 +309,7 @@ repos:
     url: https://github.com/garrytan/gstack
     branch: main
     category: eng skills
-    pinned_sha: "ab586066f7d5bbad440d78f3e0c02d6b455def2e"
+    pinned_sha: "9cf4c85066ace406a932e370042b5ed6d2719af0"
     what_it_is: >-
       A suite of 59 Claude Code slash-command skills plus a headless-browser
       CLI, running an AI engineering sprint from plan through review, QA, and
@@ -368,7 +368,7 @@ repos:
     url: https://github.com/Imbad0202/academic-research-skills
     branch: main
     category: research
-    pinned_sha: "76e8db18706b185cff674daea7f60ab3dc1a178f"
+    pinned_sha: "8c6cf29b929bc714c94248b74abc3a10d5bb28b7"
     what_it_is: >-
       A human-in-the-loop academic pipeline (deep research, paper writing,
       reviewer, integrity gates) with citation locators and a claim-faithfulness
