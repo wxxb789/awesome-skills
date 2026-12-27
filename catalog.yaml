@@ -10,7 +10,7 @@ repos:
     url: https://github.com/EveryInc/compound-engineering-plugin
     branch: main
     category: eng skills
-    pinned_sha: "87177b00adc1323f9122ffbb4f0794cd7b1603c6"
+    pinned_sha: "65e3630ef2fe35fe5294e00948fd45947d466401"
     what_it_is: >-
       A cross-harness AI coding-agent plugin of 31 chained workflow skills for
       brainstorm, plan, work, review, debug, and compound-learning loops.
@@ -108,7 +108,7 @@ repos:
     url: https://github.com/tw93/Waza
     branch: main
     category: eng skills
-    pinned_sha: "388e3e07fbe34bf8d083168ad3f729fa025b2666"
+    pinned_sha: "2e4da8393179ad2b6e3a3c4286518e8cabe729dc"
     what_it_is: >-
       Waza is a cross-agent (Claude Code/Codex/Cursor) plugin of eight
       engineering-workflow skills: think, ui, check, hunt, write, learn, read,
@@ -122,7 +122,7 @@ repos:
     url: https://github.com/tw93/Kami
     branch: main
     category: design
-    pinned_sha: "ebb5de6f9ddbbc19b4c3c47156868856ec403800"
+    pinned_sha: "6cafcbccc200dc0bed295219915a3c8034150501"
     what_it_is: >-
       A Claude Code skill and constraint-based design system that typesets
       professional documents and landing pages into branded PDF/PPTX/PNG
@@ -309,7 +309,7 @@ repos:
     url: https://github.com/garrytan/gstack
     branch: main
     category: eng skills
-    pinned_sha: "9cf4c85066ace406a932e370042b5ed6d2719af0"
+    pinned_sha: "e5d29ccd21d36e8a71e18755bb15015ebf4d8794"
     what_it_is: >-
       A suite of 59 Claude Code slash-command skills plus a headless-browser
       CLI, running an AI engineering sprint from plan through review, QA, and
@@ -368,7 +368,7 @@ repos:
     url: https://github.com/Imbad0202/academic-research-skills
     branch: main
     category: research
-    pinned_sha: "8c6cf29b929bc714c94248b74abc3a10d5bb28b7"
+    pinned_sha: "5eb1e98ca6b98bbf47069ef25896ec1c675ea070"
     what_it_is: >-
       A human-in-the-loop academic pipeline (deep research, paper writing,
       reviewer, integrity gates) with citation locators and a claim-faithfulness
