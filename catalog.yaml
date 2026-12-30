@@ -10,7 +10,7 @@ repos:
     url: https://github.com/EveryInc/compound-engineering-plugin
     branch: main
     category: eng skills
-    pinned_sha: "dc1dcadfb85415e680ba1570a4e1112faaaa1061"
+    pinned_sha: "0352f7cf2ca479365503629f964d7b67432e6375"
     what_it_is: >-
       A cross-harness AI coding-agent plugin of 31 chained workflow skills for
       brainstorm, plan, work, review, debug, and compound-learning loops.
@@ -151,7 +151,7 @@ repos:
     url: https://github.com/kunchenguid/no-mistakes
     branch: main
     category: eng skills
-    pinned_sha: "c6740007f5b26c3759fad6aaadcfca513a0de8f5"
+    pinned_sha: "f9572828f578d311b2171316594d471bd805a28c"
     what_it_is: >-
       A Go CLI that puts a local git-push gate in front of your remote, running
       an AI validation pipeline (review, test, docs, lint, push, PR, CI) before
@@ -208,7 +208,7 @@ repos:
     url: https://github.com/mvanhorn/last30days-skill
     branch: main
     category: research
-    pinned_sha: "d95277f2d684b4004383158cd71772e82dfd5cdb"
+    pinned_sha: "9e8da8e096b8c15d1e93406d649b7ca80a78f94c"
     what_it_is: >-
       A multi-host Agent Skills plugin (/last30days) that searches ~20 social
       platforms in parallel, scores results by engagement, and an AI judge
@@ -295,7 +295,7 @@ repos:
     url: https://github.com/affaan-m/ECC
     branch: main
     category: agent harness
-    pinned_sha: "b5aa19e15c8fd370319ea22f8d1104d42aa0af34"
+    pinned_sha: "d2e4edd648dd8b58386ffdcb821246eb4de66169"
     what_it_is: >-
       ECC is a harness-native agentic operator plugin (v2.0.0) shipping 278
       skills, 67 agents, hooks, rules, and MCP conventions across Claude Code,
@@ -309,7 +309,7 @@ repos:
     url: https://github.com/garrytan/gstack
     branch: main
     category: eng skills
-    pinned_sha: "2c21c26e25b66a67a0a1680cc51d44b26edcea2f"
+    pinned_sha: "d83c09ed449e9f6b0c2fc31b8b57f25de36f6e40"
     what_it_is: >-
       A suite of 59 Claude Code slash-command skills plus a headless-browser
       CLI, running an AI engineering sprint from plan through review, QA, and
@@ -353,7 +353,7 @@ repos:
     url: https://github.com/backnotprop/pstack
     branch: main
     category: eng skills
-    pinned_sha: "d15665c4fc8429eb8d2a365e9f669aad5217ec65"
+    pinned_sha: "dc8edf6e5e0dcff3bfd5ab6e4390916df0ad0c44"
     what_it_is: >-
       Poteto's ~60 standalone Agent Skills for AI-driven development (mirror of
       cursor/plugins/pstack): principle skills, architect/arena/swarm,
@@ -368,7 +368,7 @@ repos:
     url: https://github.com/Imbad0202/academic-research-skills
     branch: main
     category: research
-    pinned_sha: "d6dd43153fb7540e4b141083332ab8de115af928"
+    pinned_sha: "9ffee260dbe28794deffb74b3ff21f95dd77d744"
     what_it_is: >-
       A human-in-the-loop academic pipeline (deep research, paper writing,
       reviewer, integrity gates) with citation locators and a claim-faithfulness
