@@ -151,7 +151,7 @@ repos:
     url: https://github.com/kunchenguid/no-mistakes
     branch: main
     category: eng skills
-    pinned_sha: "f9572828f578d311b2171316594d471bd805a28c"
+    pinned_sha: "46f4b652f05f35fcda211901efefd08d7ad57e9b"
     what_it_is: >-
       A Go CLI that puts a local git-push gate in front of your remote, running
       an AI validation pipeline (review, test, docs, lint, push, PR, CI) before
@@ -208,7 +208,7 @@ repos:
     url: https://github.com/mvanhorn/last30days-skill
     branch: main
     category: research
-    pinned_sha: "9e8da8e096b8c15d1e93406d649b7ca80a78f94c"
+    pinned_sha: "9b89f81a79a0669066d2fcb3345424435c377040"
     what_it_is: >-
       A multi-host Agent Skills plugin (/last30days) that searches ~20 social
       platforms in parallel, scores results by engagement, and an AI judge
@@ -295,7 +295,7 @@ repos:
     url: https://github.com/affaan-m/ECC
     branch: main
     category: agent harness
-    pinned_sha: "d2e4edd648dd8b58386ffdcb821246eb4de66169"
+    pinned_sha: "e9d7b7fea1f123b175ae11730b3ddb9af27930d9"
     what_it_is: >-
       ECC is a harness-native agentic operator plugin (v2.0.0) shipping 278
       skills, 67 agents, hooks, rules, and MCP conventions across Claude Code,
@@ -309,7 +309,7 @@ repos:
     url: https://github.com/garrytan/gstack
     branch: main
     category: eng skills
-    pinned_sha: "d83c09ed449e9f6b0c2fc31b8b57f25de36f6e40"
+    pinned_sha: "9d992431514cb481dcc87e9b262c752214694cf9"
     what_it_is: >-
       A suite of 59 Claude Code slash-command skills plus a headless-browser
       CLI, running an AI engineering sprint from plan through review, QA, and
@@ -368,7 +368,7 @@ repos:
     url: https://github.com/Imbad0202/academic-research-skills
     branch: main
     category: research
-    pinned_sha: "9ffee260dbe28794deffb74b3ff21f95dd77d744"
+    pinned_sha: "024f3d02e513ff3ad54fc7ba3bd612770098323d"
     what_it_is: >-
       A human-in-the-loop academic pipeline (deep research, paper writing,
       reviewer, integrity gates) with citation locators and a claim-faithfulness
