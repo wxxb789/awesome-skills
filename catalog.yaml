@@ -10,7 +10,7 @@ repos:
     url: https://github.com/EveryInc/compound-engineering-plugin
     branch: main
     category: eng skills
-    pinned_sha: "0352f7cf2ca479365503629f964d7b67432e6375"
+    pinned_sha: "8a3dd33352e844d03bb2059e27fa23cf552313f6"
     what_it_is: >-
       A cross-harness AI coding-agent plugin of 31 chained workflow skills for
       brainstorm, plan, work, review, debug, and compound-learning loops.
@@ -151,7 +151,7 @@ repos:
     url: https://github.com/kunchenguid/no-mistakes
     branch: main
     category: eng skills
-    pinned_sha: "46f4b652f05f35fcda211901efefd08d7ad57e9b"
+    pinned_sha: "91b8a3ece77878341fd9c3c81c169eeafb02dfb9"
     what_it_is: >-
       A Go CLI that puts a local git-push gate in front of your remote, running
       an AI validation pipeline (review, test, docs, lint, push, PR, CI) before
@@ -295,7 +295,7 @@ repos:
     url: https://github.com/affaan-m/ECC
     branch: main
     category: agent harness
-    pinned_sha: "e9d7b7fea1f123b175ae11730b3ddb9af27930d9"
+    pinned_sha: "5f4c295bc1d4b8fc0196e2f5ae18a8a8392649e0"
     what_it_is: >-
       ECC is a harness-native agentic operator plugin (v2.0.0) shipping 278
       skills, 67 agents, hooks, rules, and MCP conventions across Claude Code,
@@ -309,7 +309,7 @@ repos:
     url: https://github.com/garrytan/gstack
     branch: main
     category: eng skills
-    pinned_sha: "9d992431514cb481dcc87e9b262c752214694cf9"
+    pinned_sha: "1ec93813b05036cc3e3d9121818985d8acf0cbfd"
     what_it_is: >-
       A suite of 59 Claude Code slash-command skills plus a headless-browser
       CLI, running an AI engineering sprint from plan through review, QA, and
@@ -353,7 +353,7 @@ repos:
     url: https://github.com/backnotprop/pstack
     branch: main
     category: eng skills
-    pinned_sha: "dc8edf6e5e0dcff3bfd5ab6e4390916df0ad0c44"
+    pinned_sha: "b5c32a3cc6cf2cefbaf1e5c35b933d614635ad5f"
     what_it_is: >-
       Poteto's ~60 standalone Agent Skills for AI-driven development (mirror of
       cursor/plugins/pstack): principle skills, architect/arena/swarm,
@@ -368,7 +368,7 @@ repos:
     url: https://github.com/Imbad0202/academic-research-skills
     branch: main
     category: research
-    pinned_sha: "024f3d02e513ff3ad54fc7ba3bd612770098323d"
+    pinned_sha: "2cc9e41402fa895a5fd3e9ce6288fe21951ef24a"
     what_it_is: >-
       A human-in-the-loop academic pipeline (deep research, paper writing,
       reviewer, integrity gates) with citation locators and a claim-faithfulness
